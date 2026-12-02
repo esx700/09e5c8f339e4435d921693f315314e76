@@ -1,8 +1,9 @@
 {
   "appId": 373,
   "domains": [
-    "https://panel.lynx-panel.com"
+    "d368cuhccwysn0.cloudfront.net",
+    "dp2l1bztx8f43.cloudfront.net"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-02T06:02:45Z"
+  "updatedAt": "2026-12-02T13:16:46Z"
 }
